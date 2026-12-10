@@ -1,9 +1,9 @@
 <p align="center">
   <img src="assets/banner-jolly.svg" alt="Hi, I'm Sweta. A terminal banner for a CS student from Assam exploring C++, Python, web dev and AI/ML." width="100%"/>
 </p>
+<br>
 
-# Hey there!
-Welcome to my Tech Journal!<br><br>
+<h1><b>Welcome to my Tech Journal!</b></h1>
 
 I'm Sweta, a college student from Assam, India, currently pursuing my BCA.<br>
 This is where I document my tech journey — the things I learn, the projects
